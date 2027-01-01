@@ -1,0 +1,58 @@
+{
+  "month": "January 2027",
+  "exportedAt": "2027-01-01T16:01:46.332Z",
+  "habits": [
+    {
+      "id": "h1",
+      "name": "More pray to God"
+    },
+    {
+      "id": "h2",
+      "name": "Have a good body / glow up (evening gym 19:30–21:00)"
+    },
+    {
+      "id": "h3",
+      "name": "Eating good"
+    },
+    {
+      "id": "h4",
+      "name": "Study 4 hours every day"
+    },
+    {
+      "id": "h5",
+      "name": "1 day 3 pages"
+    },
+    {
+      "id": "h6",
+      "name": "Study a new skill before sleep (10 minutes)"
+    },
+    {
+      "id": "h7",
+      "name": "Skincare before sleep"
+    }
+  ],
+  "checks": {
+    "h4": {
+      "1": false
+    }
+  },
+  "harshMode": true,
+  "activeDay": 1,
+  "view": "today",
+  "summary": {
+    "doneChecks": 0,
+    "possibleChecks": 7,
+    "pct": 0,
+    "failPct": 100,
+    "streak": 0,
+    "bestDay": {
+      "day": 1,
+      "pct": 0
+    },
+    "worstDay": {
+      "day": 1,
+      "pct": 0
+    },
+    "daysElapsed": 1
+  }
+}
